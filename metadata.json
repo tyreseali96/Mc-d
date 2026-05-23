@@ -1,0 +1,6 @@
+{
+  "name": "McDonald's App",
+  "description": "High-converting single-page website for McDonald's.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
